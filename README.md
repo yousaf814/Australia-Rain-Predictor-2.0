@@ -89,32 +89,7 @@ python app.py
 
 ## 🌐 Deploy for Free
 
-### ✅ 1️⃣ HuggingFace Spaces (Recommended)
-
-Create a Space → Select **Gradio**
-
-Upload:
-
-✅ `app.py`  
-✅ `rain_model.pkl`  
-✅ `label_encoders.pkl`  
-✅ `default_values.pkl`  
-✅ `requirements.txt`
-
-✅ Done — **Rain Predictor is now public! 🎉**
-
----
-
-### ✅ 2️⃣ Render Deployment
-
-- Connect GitHub repo  
-- Create a **Free Web Service**  
-- Start command:
-
-python app.py
-✅ Auto deployment + always online
-
----
+live model Url : https://7c738cf6e9f78bdb67.gradio.live
 
 ## 🧪 Possible Future Improvements
 
