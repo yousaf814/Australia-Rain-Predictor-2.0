@@ -89,7 +89,7 @@ python app.py
 
 ## 🌐 Deploy for Free
 
-live model Url : https://7c738cf6e9f78bdb67.gradio.live
+live model Url :  https://0df863c1cd83f14577.gradio.live
 
 ## 🧪 Possible Future Improvements
 
