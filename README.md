@@ -87,10 +87,6 @@ python app.py
 
 ---
 
-## 🌐 Deploy for Free
-
-live model Url : https://709760742efd5e985f.gradio.live
-
 ## 🧪 Possible Future Improvements
 
 ✅ Add **Rain Probability** output  
