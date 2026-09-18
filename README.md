@@ -101,7 +101,7 @@ python app.py
 **Created by :** `Yousaf Sulaiman`  
 **Dataset :** `WeatherAUS`
 
-**LinkedIn Profile :** www.linkedin.com/in/yousaf-sulaiman-4ab7212a8
+**LinkedIn Profile :** [Yousaf Sulaiman](https://www.linkedin.com/in/yousaf-sulaiman-4ab7212a8)
 
 ⭐ If you find this useful, please **star the repository!**  
 Your support encourages future work 😊
